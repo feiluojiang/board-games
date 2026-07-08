@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>棋类对弈 · 围棋 / 五子棋 / 象棋</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- 顶栏 -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot black"></span>
+        <span class="logo-dot white"></span>
+        <h1>棋类对弈</h1>
+      </div>
+      <div class="turn">
+        <span id="turn-dot" class="turn-dot black"></span>
+        <span id="turn-label">黑方</span>
+      </div>
+    </header>
+
+    <!-- 游戏切换 Tab（由 app.js 填充） -->
+    <nav id="game-tabs" class="tabs"></nav>
+
+    <div class="layout">
+      <!-- 设置面板（动态） -->
+      <aside class="panel">
+        <section id="settings-panel" class="card"></section>
+        <section id="actions-panel" class="card"></section>
+        <section class="card tips">
+          <h2 class="card-title">玩法</h2>
+          <ul id="tips-list">
+            <li>选择游戏与难度后点击「新对局」</li>
+            <li>围棋 / 五子棋：点击交叉点落子</li>
+            <li>象棋：先点己方棋子，再点目标位置移动</li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- 棋盘 -->
+      <main class="board-area">
+        <div class="status-bar"><span id="status">准备就绪</span></div>
+        <div id="board-wrap" class="board-wrap">
+          <canvas id="board" aria-label="棋盘"></canvas>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- 结果弹窗 -->
+  <div id="modal" class="modal-mask">
+    <div class="modal">
+      <h2 id="modal-title">对局结束</h2>
+      <pre id="modal-detail"></pre>
+      <div class="modal-actions">
+        <button id="modal-newgame" class="btn primary">再来一局</button>
+        <button id="modal-close" class="btn">关闭</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 围棋核心（保留） -->
+  <script src="js/board.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/ai.js"></script>
+  <!-- 游戏控制器（各游戏自洽） -->
+  <script src="js/games/go.js"></script>
+  <script src="js/games/gomoku.js"></script>
+  <script src="js/games/xiangqi.js"></script>
+  <!-- 多游戏外壳 -->
+  <script src="js/app.js"></script>
+</body>
+</html>
