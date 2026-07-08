@@ -1,7 +1,11 @@
 # 棋类对弈 · 围棋 / 五子棋 / 中国象棋
 
+[![在线体验](https://img.shields.io/badge/在线体验-立即开战-brightgreen?style=flat-square&logo=github&logoColor=white)](https://feiluojiang.github.io/board-games/)
+[![部署状态](https://img.shields.io/github/deployments/feiluojiang/board-games/github-pages?style=flat-square&label=部署状态&logo=github&logoColor=white)](https://feiluojiang.github.io/board-games/)
+
 一个纯前端（HTML / CSS / 原生 JavaScript，**无任何后端依赖**）的多棋类人机对战平台。
 **双击 `index.html` 即可运行**，无需安装、无需服务器。顶部切换三种棋。
+**在线访问**：<https://feiluojiang.github.io/board-games/>
 
 ## 功能总览
 
